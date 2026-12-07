@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="佐賀のITコミュニティが、一日だけ全部まざる。SAGA IT Community Day 2027。">
+  <meta name="theme-color" content="#f2f0e9">
+  <title>SAGA IT COMMUNITY DAY 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" aria-label="サイトヘッダー">
+    <a class="brand" href="#top" aria-label="SAGA IT Community Day トップへ">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>SITCD2027</span>
+    </a>
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <a href="#about">ABOUT</a>
+      <a href="#communities">COMMUNITIES</a>
+      <a href="#program">PROGRAM</a>
+    </nav>
+    <a class="header-cta magnetic" href="#join"><span>参加する</span><span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-stamp" aria-hidden="true">COMMUNITY<br>DRIVEN<br>IN SAGA</div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal">HELLO, SAGA. / COMMUNITY EXPERIMENT 2027</p>
+        <h1 id="hero-title" aria-label="SAGA IT COMMUNITY DAY">
+          <span class="hero-line hero-line-1">SAGA</span>
+          <span class="hero-line hero-line-2">IT <i aria-hidden="true">●</i> COMMUNITY</span>
+          <span class="hero-line hero-line-3">DAY</span>
+        </h1>
+      </div>
+      <div class="hero-bottom reveal">
+        <dl class="event-facts">
+          <div><dt>DATE</dt><dd data-event="date">2027 / 02 / 20</dd></div>
+          <div><dt>PLACE</dt><dd data-event="venue">SAGA CITY / TBA</dd></div>
+          <div><dt>ENTRY</dt><dd data-event="fee">TBA</dd></div>
+        </dl>
+        <a class="circle-link magnetic" href="#join" aria-label="参加申し込みへ">
+          <span>JOIN<br>THE DAY</span><b aria-hidden="true">↘</b>
+        </a>
+      </div>
+      <div class="hero-ticker" aria-hidden="true">
+        <div>CONNECT — MIX — IGNITE — PEOPLE — COMMUNITY — PLAY — CONNECT — MIX — IGNITE — PEOPLE — COMMUNITY — PLAY —</div>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="about" aria-labelledby="intro-title">
+      <div class="section-label reveal"><span>01</span> WHY WE GATHER</div>
+      <div class="intro-grid">
+        <p class="intro-kicker reveal">技術より先に、<br>人と出会おう。</p>
+        <div>
+          <h2 id="intro-title" class="display-ja reveal">佐賀のITコミュニティが、<br><em>一日だけ全部まざる。</em></h2>
+          <div class="intro-body reveal">
+            <p>普段は別々の場所で活動している人たちが、コミュニティの壁を越えて集まる日。</p>
+            <p>見るだけでもいい。話してもいい。作ってもいい。</p>
+            <p>次に何かを始める仲間が、ここで見つかるかもしれない。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey" aria-label="つながりの物語">
+      <div class="journey-copy">
+        <div class="section-label light"><span>02</span> HOW IT BEGINS</div>
+        <p class="journey-index">CHAPTER <strong id="chapter-number">01</strong> / 04</p>
+        <div class="chapter-title" aria-live="polite">
+          <span id="chapter-word">ALONE</span>
+          <small id="chapter-sub">それぞれの場所から。</small>
+        </div>
+      </div>
+      <div class="journey-stage" aria-hidden="true">
+        <svg class="connection-lines" viewBox="0 0 1000 760" preserveAspectRatio="none">
+          <path d="M142,151 C300,90 328,260 500,281 S730,180 862,240" />
+          <path d="M190,579 C305,430 450,610 620,490 S790,520 886,621" />
+          <path d="M142,151 C248,280 168,470 190,579" />
+          <path d="M500,281 C590,360 720,350 886,621" />
+        </svg>
+        <div class="story-card story-card-a"><b>CODE</b><span>01</span></div>
+        <div class="story-card story-card-b"><b>AI</b><span>02</span></div>
+        <div class="story-card story-card-c"><b>DESIGN</b><span>03</span></div>
+        <div class="story-card story-card-d"><b>LOCAL</b><span>04</span></div>
+        <div class="story-core"><span>SAGA</span></div>
+      </div>
+      <div class="chapter-triggers" aria-hidden="true">
+        <div data-chapter="1"></div><div data-chapter="2"></div><div data-chapter="3"></div><div data-chapter="4"></div>
+      </div>
+    </section>
+
+    <section class="communities section-pad" id="communities" aria-labelledby="communities-title">
+      <div class="section-label reveal"><span>03</span> COMMUNITY / COMMUNITY / COMMUNITY</div>
+      <div class="section-head">
+        <h2 id="communities-title" class="display-en reveal">DIFFERENT<br>IS <em>GOOD.</em></h2>
+        <p class="reveal">プログラミング、クラウド、AI、ものづくり。<br>いつもの輪を、少しだけはみ出そう。</p>
+      </div>
+      <div class="community-list" id="community-list" aria-label="参加コミュニティ一覧"></div>
+    </section>
+
+    <section class="galaxy" aria-labelledby="galaxy-title">
+      <div class="galaxy-copy">
+        <div class="section-label light"><span>04</span> ONE DAY, SAME ORBIT</div>
+        <h2 id="galaxy-title">INDEPENDENT.<br><i>TOGETHER.</i></h2>
+        <p>誰かの傘下じゃない。<br>それぞれのまま、一日だけ同じ軌道へ。</p>
+      </div>
+      <div class="galaxy-visual" id="galaxy-visual">
+        <canvas id="galaxy-canvas" aria-hidden="true"></canvas>
+        <div class="galaxy-core" aria-hidden="true"><span>SAGA IT</span><b>COMMUNITY</b><span>DAY</span></div>
+        <div id="orbit-labels" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="program section-pad" id="program" aria-labelledby="program-title">
+      <div class="section-label reveal"><span>05</span> THE DAY</div>
+      <div class="program-heading">
+        <h2 id="program-title" class="display-en reveal">PROGRAM<span> *TENTATIVE</span></h2>
+        <p class="reveal">ひとつの正解より、<br>たくさんの「やってみたい」を。</p>
+      </div>
+      <div class="program-list" id="program-list"></div>
+      <p class="program-footnote">* TENTATIVE / 暫定。詳細は決まり次第更新します</p>
+    </section>
+
+    <section class="happens" aria-labelledby="happens-title">
+      <h2 id="happens-title" class="sr-only">ここで起きること</h2>
+      <div class="section-label light reveal"><span>06</span> WHAT HAPPENS HERE?</div>
+      <article class="happens-row reveal">
+        <span>01</span><h3>DISCOVER</h3><p>知らなかった技術や<br>活動に出会う。</p>
+      </article>
+      <article class="happens-row reveal">
+        <span>02</span><h3>CONNECT</h3><p>普段会わない人と<br>言葉を交わす。</p>
+      </article>
+      <article class="happens-row reveal">
+        <span>03</span><h3>START</h3><p>「今度一緒にやろう」<br>が生まれる。</p>
+      </article>
+    </section>
+
+    <section class="everyone section-pad" aria-labelledby="everyone-title">
+      <div class="section-label reveal"><span>07</span> OPEN TO EVERYONE</div>
+      <h2 id="everyone-title" class="display-en reveal">YOU DON'T HAVE<br>TO BE AN <em>ENGINEER.</em></h2>
+      <p class="everyone-lead reveal">ITに詳しくなくても、ぜんぜん大丈夫。</p>
+      <div class="people-wall" id="people-wall" aria-label="歓迎する人たち"></div>
+      <p class="everyone-end reveal">「なんか面白そう」と思ったあなたも、もちろん。</p>
+    </section>
+
+    <section class="big-message" aria-label="メッセージ">
+      <div class="horizon" aria-hidden="true"></div>
+      <p class="big-message-small reveal">DON'T WAIT FOR PERMISSION.</p>
+      <h2><span>佐賀から、</span><strong>勝手に<br>始めよう。</strong></h2>
+      <div class="floating-dot dot-a" aria-hidden="true"></div>
+      <div class="floating-dot dot-b" aria-hidden="true"></div>
+    </section>
+
+    <section class="join" id="join" aria-labelledby="join-title">
+      <p class="join-overline reveal">THE NEXT CONNECTION COULD BE YOURS.</p>
+      <h2 id="join-title" class="reveal">SEE YOU<br>IN <i>SAGA.</i></h2>
+      <div class="join-meta reveal">
+        <div><span>DATE</span><strong data-event="date">2027 / 02 / 20</strong></div>
+        <div><span>VENUE</span><strong data-event="venue">SAGA CITY / TBA</strong></div>
+      </div>
+      <a class="join-button magnetic reveal" data-event-link="entry" href="#">
+        <span>JOIN THE EVENT</span><b aria-hidden="true">↗</b>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-title">SAGA IT<br>COMMUNITY DAY</div>
+    <p>COMMUNITY DRIVEN<br>MADE IN SAGA</p>
+    <nav aria-label="フッターナビゲーション">
+      <a data-event-link="sns" href="#">SNS ↗</a>
+      <a data-event-link="event" href="#">EVENT PAGE ↗</a>
+      <a data-event-link="contact" href="#">CONTACT ↗</a>
+    </nav>
+    <p class="copyright">© 2027 SAGA IT COMMUNITY DAY</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
