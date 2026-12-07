@@ -3,8 +3,8 @@ const eventData = {
   name: "SAGA IT Community Day",
   date: "2027 / 02 / 20",
   time: "TBA",
-  venue: "SAGA CITY / TBA",
-  address: "TBA",
+  venue: "佐賀市市民活動プラザ７階第会議室",
+  address: "佐賀市市民活動プラザ７階第会議室",
   fee: "TBA",
   links: {
     entry: "#",
@@ -20,7 +20,9 @@ const eventData = {
     { name: "JAWS-UG 佐賀", description: "AWSをきっかけに、クラウドの知見と挑戦をつなぐユーザーグループ。", color: "#bfdbfe" },
     { name: "SUITEN-粋天", description: "AIをテーマに、粋な会話で、切磋琢磨する空間。", color: "#c7d2fe" },
     { name: "隣のエンジニア_伊万里", description: "伊万里市を中心に活動する、IT従事者の情報共有や交流等を目的としたコミュニティ。", color: "#a5f3fc" },
-    { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#bfdbfe" }
+    { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#bfdbfe" },
+    { name: "CoderDojo さが", description: "4歳児～高校生を対象としたプログラミング勉強会と、その保護者を対象としたICTリテラシーの勉強会。", color: "#c7d2fe" },
+    { name: "CoderDojoSAGA@駅前中央", description: "子どもたちが主体的にプログラミングやデジタル技術を学べる非営利の学習コミュニティです。", color: "#a5f3fc" }
   ],
   program: [
     { time: "10:00", name: "OPEN", type: "DOORS / HELLO" },
