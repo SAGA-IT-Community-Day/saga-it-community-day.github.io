@@ -31,7 +31,48 @@ const eventData = {
     { time: "15:00", name: "LIGHTNING TALKS", type: "5 MIN / SPARK" },
     { time: "17:00", name: "MIX & CONNECT", type: "MEET / START" }
   ],
-  people: ["学生", "エンジニア", "デザイナー", "経営者", "医療関係者", "教員", "子ども", "IT初心者"]
+  people: [
+    {
+      en: "ENGINEER",
+      title: "現役エンジニア",
+      body: "Web、インフラ、クラウド、組み込みなど。\n地元で同業とつながりたい、登壇してみたい人。"
+    },
+    {
+      en: "USE IT",
+      title: "IT以外の仕事で\nITを使いこなしたい社会人",
+      body: "事務、営業、医療、福祉、農業、行政など。\n生成AIやノーコードで仕事を楽にしたい人。"
+    },
+    {
+      en: "DX LEAD",
+      title: "DX担当者・経営者",
+      body: "地元の中小企業や自治体で、\nIT導入やデータ活用を任されている人。"
+    },
+    {
+      en: "STUDENT",
+      title: "学生",
+      body: "高校・高専・大学・専門学校。\n佐賀のIT業界を知りたい、\n作ったものを見せたい人。"
+    },
+    {
+      en: "FAMILY",
+      title: "子どもと保護者",
+      body: "プログラミングに興味を持ち始めた家族。\nタイピング大会や展示を目当てに来る人。"
+    },
+    {
+      en: "MAKER",
+      title: "ものづくり・趣味勢",
+      body: "ゲーム制作、自作キーボード、ガジェット好き。\n作品を見てほしい、同好の士に会いたい人。"
+    },
+    {
+      en: "LEARN AGAIN",
+      title: "これから学びたい人、\n学び直したい人",
+      body: "転職を考えている人、子育てが一段落した人、\nシニアなど。"
+    },
+    {
+      en: "U / I TURN",
+      title: "県外・U・Iターン検討者",
+      body: "佐賀出身で県外にいる人や、\n佐賀に移ってきたエンジニア。\n地元のつながりがほしい人。"
+    }
+  ]
 };
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -78,10 +119,13 @@ function renderProgram() {
 
 function renderPeople() {
   const wall = document.querySelector("#people-wall");
-  wall.innerHTML = eventData.people.map((person, index) => {
-    const rotation = [-2, 1.5, -1, 2.5, -1.5, 1, -2.5, 2][index % 8];
-    return `<span class="person-tag reveal" style="--rotate:${rotation}deg">${person}</span>`;
-  }).join("");
+  wall.innerHTML = eventData.people.map((person, index) => `
+    <article class="audience-row reveal">
+      <span class="audience-no">${String(index + 1).padStart(2, "0")}</span>
+      <h3 class="audience-title"><span class="audience-en">${person.en}</span>${person.title.replace(/\n/g, "<br>")}</h3>
+      <p class="audience-body">${person.body.replace(/\n/g, "<br>")}</p>
+    </article>
+  `).join("");
 }
 
 function initReveal() {
