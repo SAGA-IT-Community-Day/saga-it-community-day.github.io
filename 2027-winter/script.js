@@ -22,7 +22,8 @@ const eventData = {
     { name: "隣のエンジニア_伊万里", description: "伊万里市を中心に活動する、IT従事者の情報共有や交流等を目的としたコミュニティ。", color: "#a5f3fc" },
     { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#bfdbfe" },
     { name: "CoderDojo さが", description: "4歳児～高校生を対象としたプログラミング勉強会と、その保護者を対象としたICTリテラシーの勉強会。", color: "#c7d2fe" },
-    { name: "CoderDojoSAGA@駅前中央", description: "子どもたちが主体的にプログラミングやデジタル技術を学べる非営利の学習コミュニティです。", color: "#a5f3fc" }
+    { name: "CoderDojoSAGA@駅前中央", description: "子どもたちが主体的にプログラミングやデジタル技術を学べる非営利の学習コミュニティです。", color: "#a5f3fc" },
+    { name: "コメスタ", description: "コメディカルの人たちと統計を学んだり、エンジニアの勉強会の知識を共有したりする、学び合いのコミュニティ。", color: "#bfdbfe" }
   ],
   program: [
     { time: "10:00", name: "OPEN", type: "DOORS / HELLO" },
