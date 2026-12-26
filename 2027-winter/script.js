@@ -50,7 +50,7 @@ const eventData = {
     },
     {
       en: "DX LEAD",
-      title: "DX,AX担当者・経営者",
+      title: "DX/AX担当者・経営者",
       body: "地元の中小企業や自治体で、\nIT導入やデータ活用を任されている人。"
     },
     {
