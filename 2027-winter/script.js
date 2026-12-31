@@ -7,8 +7,8 @@ const eventData = {
   address: "佐賀市市民活動プラザ７階第会議室",
   fee: "TBA",
   links: {
-    entry: "#",
-    event: "#",
+    entry: "https://luma.com/5dhzezcg",
+    event: "https://luma.com/5dhzezcg",
     sns: "#",
     contact: "#"
   },
@@ -90,10 +90,14 @@ function applyEventData() {
   document.querySelectorAll('[data-event="fee"]').forEach((el) => { el.textContent = eventData.fee; });
   document.querySelectorAll("[data-event-link]").forEach((el) => {
     const key = el.dataset.eventLink;
-    el.href = eventData.links[key] || "#";
-    if (el.href.endsWith("#")) {
+    const url = eventData.links[key] || "#";
+    el.href = url;
+    if (url === "#") {
       el.addEventListener("click", (event) => event.preventDefault());
       el.setAttribute("aria-label", `${el.textContent.trim()}（準備中）`);
+    } else if (/^https?:\/\//.test(url)) {
+      el.target = "_blank";
+      el.rel = "noopener noreferrer";
     }
   });
 }
